@@ -8,3 +8,6 @@ https://cseweb.ucsd.edu/classes/sp19/cse291-d/Files/CSE291_09_ParticleBasedFluid
 ## Simulation in Computer Graphics Particle-based Fluid Simulation <br>
 https://cg.informatik.uni-freiburg.de/course_notes/sim_10_sph.pdf <br>
 ***
+## Blazing Fast Neighbor Search with Spatial Hashing
+https://matthias-research.github.io/pages/tenMinutePhysics/11-hashing.pdf <br>
+***

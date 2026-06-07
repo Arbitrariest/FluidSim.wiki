@@ -11,8 +11,7 @@ Müller, M. _Blazing Fast Neighbor Search with Spatial Hashing_ Available: https
 
 Wikipedia Contributors (2025) _AoS and SoA_ Available: https://en.wikipedia.org/wiki/AoS_and_SoA [06 June 2026] <br>
 *E:* <br>
-Structure containing arrays of continuous data optimise for SIMD, an array of these structures allow for better chunking and locality, esp for threading<br>
-[7 - 6 - 26] <br>
+Structure containing arrays of continuous data optimise for SIMD, an array of these structures allow for better chunking and locality, esp for threading [7 - 6 - 26] <br>
 
 
 Sebastian Lague (2024) _Coding Adventure: Simulating Fluids_ Available: https://youtu.be/rSKMYc1CQHE?si=cg9g6-dncwKZkTtG [06 June 2026] <br>

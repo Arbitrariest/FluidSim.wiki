@@ -15,3 +15,9 @@ Structure containing arrays of continuous data optimise for SIMD, an array of th
 
 
 Sebastian Lague (2024) _Coding Adventure: Simulating Fluids_ Available: https://youtu.be/rSKMYc1CQHE?si=cg9g6-dncwKZkTtG [06 June 2026] <br>
+
+Joey de Vries (2019) _Learn OpenGL_ Available: https://learnopengl.com [06 June 2026] <br> 
+
+Victor Gordon (2022) _OpenGL Tutorials_ Available: https://www.youtube.com/playlist?list=PLPaoO-vpZnumdcb4tZc4x5Q-v7CkrQ6M- [13/06/2026] <br>
+
+
